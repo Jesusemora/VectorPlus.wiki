@@ -35,7 +35,9 @@ use these to quickly obtain a "vector" in a given direction, or a `Vector2` fill
 |*`float fastDistance(Vector2 a, Vector2 b)`*| returns the distance between a and b in a tiled space ( like chess )|
 |*`float Distance(Vector2 a, Vector2 b)`*| returns the exact distance between a and b|
 |*`float Dot(Vector2 a, Vector2 b)`*| returns the dot product of a and b|
-|*`Vector2 Lerp(Vector2 a, Vector2 b)`*| returns the middle point between a and b, equivalent to glsl mix(a, b, 0.5) or cg lerp(a, b, 0.5)|
+|*`Vector2 Lerp(Vector2 a, Vector2 b)`*| returns the middle point between a and b, equivalent to glsl `mix(a, b, 0.5)` or cg `lerp(a, b, 0.5)`|
+|*`Vector2 Lerp(Vector2 a, Vector2 b, float c)`*| returns the point `c` between `a` and `b`, equivalent to glsl `mix(a, b, c)` or cg `lerp(a, b, c)`|
+|*`Vector2 Slerp(Vector2 a, Vector2 b, float c)`*| smooth interpolation between `a` and `b` given `c`.|
 |||
 
 ## constructors
