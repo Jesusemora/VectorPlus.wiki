@@ -45,7 +45,10 @@ use these to quickly obtain a "vector" in a given direction, or a `Vector3` fill
 |*`float Distance(Vector3 a, Vector3 b)`*| returns the exact distance between a and b|
 |*`float Dot(Vector3 a, Vector3 b)`*| returns the dot product of a and b|
 |*`Vector3 Cross(Vector3 a, Vector3 b)`*| returns the cross product of a and b|
-|*`Vector3 Lerp(Vector3 a, Vector3 b)`*| returns the middle point between a and b, equivalent to glsl mix(a, b, 0.5) or cg lerp(a, b, 0.5)|
+|*`Vector3 Lerp(Vector3 a, Vector3 b)`*| returns the middle point between a and b, equivalent to glsl `mix(a, b, 0.5)` or cg `lerp(a, b, 0.5)`|
+|*`Vector3 Lerp(Vector3 a, Vector3 b, float c`*| returns the point `c` between `a` and `b`, equivalent to glsl `mix(a, b, c)` or cg `lerp(a, b, c)`|
+|*`Vector3 Slerp(Vector3 a, Vector3 b, float c`*| smooth interpolation between `a` and `b` given `c`.|
+|||
 
 ## constructors
 
