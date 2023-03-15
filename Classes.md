@@ -6,6 +6,8 @@
 
 [[Vector4]]
 
+[[Quaternion]]
+
 [[Matrix4x4]]
 
 [[Texture]]
