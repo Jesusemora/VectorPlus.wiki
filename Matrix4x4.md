@@ -17,7 +17,6 @@
 |*`void toArray(float (&obj)[4][4])`*| fills a float matrix of size `[4][4]` `obj` with the values of the current `Matrix4x4`|
 |*`void Rotate(float phi, float theta, float psi)`*| rotates current `Matrix4x4` using euler axes, in ranges between -1 and 1|
 |*`void Rotate(Vector3 euler)`*| rotates current `Matrix4x4` using euler axes, in ranges between -1 and 1|
-|*`void Rotate(Vector4 quaternion)`*| rotates current `Matrix4x4` using a quaternion. *currently does nothing. work in progress*|
 |*`void Translate(Vector3 translation)`*| translates the current `Matrix4x4` in the directions given by `Vector3`|
 |*`void Translate(float x, float y, float z)`*| translates the current `Matrix4x4` in the directions **x**, **y** and **z**|
 |||
@@ -34,11 +33,11 @@ a `Matrix4x4` containing an identity matrix.
 |:---|:---|
 |*`Matrix4x4 Euler(float phi, float theta, float psi)`*| generates and returns a `Matrix4x4` given euler rotation in axes **x**, **y** and **z**|
 |*`Matrix4x4 EulerRotation(float x, float y, float z)`*| generates and returns a `Matrix4x4` given euler rotation in axes **x**, **y** and **z**, but using values between -1 and 1 for rotation|
-|*`Matrix4x4 QuaternionRotation(Vector4 quaternion)`*| converts the Quaternion quaternion into a `Matrix4x4` for use in opengl.|
+|*`Matrix4x4 QuaternionRotation(IVector4 quaternion)`*| converts the `Quaternion` quaternion into a `Matrix4x4` for use in opengl.|
 |*`Matrix4x4 QuaternionRotation(float i, float j, float k, float L)`*| converts the Quaternion formed by `i, j, k, L` into a `Matrix4x4` for use in opengl.|
 |*`Matrix4x4 QuaternionRotation(Vector3 euler)`*| generates a `Matrix4x4` from a quaternion generated from euler axes. for use in opengl.|
-|*`Matrix4x4 QuaternionRotation(float rx, float ry, float rz)`*| generates a `Matrix4x4` from a quaternion generated from euler axes. for use in opengl.|
-|*`Vector4 QuaternionEuler(Vector3 axes)`*| generates a quaternion from euler axes.|
+|*`Matrix4x4 QuaternionRotation(float rx, float ry, float rz)`*| generates a `Matrix4x4` from a quaternion generated from euler axes. for use in opengl.*inefficient, it is better to calculate rotation between `Quaternion` and then transform into matrix once*|
+|*`Vector4 QuaternionEuler(Vector3 axes)`*| generates a quaternion from euler axes. *inefficient, it is better to calculate rotation between `Quaternion` and then transform into matrix once*|
 |||
 |*`Matrix4x4 Translation(float x, float y, float z)`*| generates and returns a translation matrix|
 |*`Matrix4x4 Translation(Vector3 translation)`*| generates and returns a translation matrix|
@@ -60,6 +59,7 @@ a `Matrix4x4` containing an identity matrix.
 |*`Matrix4x4`*| generates a `Matrix4x4` containing an identity matrix, wihtout parameters|
 |*`Matrix4x4(float (&obj)[4][4])`*| initializes `Matrix4x4` from an matrix of `float` of size `[4][4]`|
 |*`Matrix4x4(float (&x)[4], float (&y)[4], float (&z)[4], float (&w)[4])`*| initializes `Matrix4x4` from 4 arrays of `float` of size 4|
+|*`Matrix4x4(Quaternion quaternion)`*| initializes `Matrix4x4` from a quaternion, resulting in a rotation matrix|
 #### operators
 
 `operator+` adds two `Matrix4x4`s
