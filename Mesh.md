@@ -16,5 +16,7 @@
 |:---|:---|
 |*`void GetTangents()`*| generates tangents and fills the vector `tangents`. used with `glDrawElements`|
 |*`void GetTangentsTriangles()`*| generates tangents when `vertices` is divisible by 3. used with `glDrawArrays`. Gives bad results, should be removed eventually.|
+|*`void RecalculateNormals()`*| clears `normals` and fills it with newly generated normals from vertices and faces |
+|*`void CalculateNormals()`*| calculates and fills `normals` with unit normal vectors generated from vertices and faces |
 |*`string debug()`*| returns a string with the sizes of the vectors of Mesh, used for testing of model loading and general debuging.|
 |||
