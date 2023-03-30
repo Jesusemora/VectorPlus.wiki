@@ -3,12 +3,14 @@
 ## Variables
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;||
 |:---|:---|
-|*`Vector4 pos[4]`*| naked array containing the values of `Matrix4x4`. The values are stored as an array of `Vector4`, so it is posible to do `MyMatrix.x.x` to access individual elements of the matrix or `MyMatrix.x` to access a `Vector4`. *this is mostly used internally, use x y z w whenever posible*|
-|*`Vector4 &x`*| reference to the first  element of `pos[]`. can be used as `myVector4.x`.|
-|*`Vector4 &y`*| reference to the second element of `pos[]`. can be used as `myVector4.y`.|
-|*`Vector4 &z`*| reference to the third  element of `pos[]`. can be used as `myVector4.z`.|
-|*`Vector4 &w`*| reference to the fourth element of `pos[]`. can be used as `myVector4.w`.|
+|*`float pos[4][4]`*| naked array containing the values of `Matrix4x4`. The values are stored as a matrix of `float`. *this is mostly used internally, use x y z w whenever possible*||
+|*`Sub4 &x`*| reference to `pos[0]`. can be used as `myVector4.x.x`. can be assigned an `IVector4` (Vector4 or Quaternion) *or* a float[4] *or* the Sub4 reference from another `Matrix4x4` (like myMatrix.x = myMatrix2.x) *or* a `Vector3` *or* addition and subtraction of other Sub4 references from `Matrix4x4`.|
+|*`Sub4 &y`*| reference to `pos[1]`. can be used as `myVector4.y.x`. can be assigned an `IVector4` (Vector4 or Quaternion) *or* a float[4] *or* the Sub4 reference from another `Matrix4x4` (like myMatrix.x = myMatrix2.x) *or* a `Vector3` *or* addition and subtraction of other Sub4 references from `Matrix4x4`.|
+|*`Sub4 &z`*| reference to `pos[2]`. can be used as `myVector4.z.x`. can be assigned an `IVector4` (Vector4 or Quaternion) *or* a float[4] *or* the Sub4 reference from another `Matrix4x4` (like myMatrix.x = myMatrix2.x) *or* a `Vector3` *or* addition and subtraction of other Sub4 references from `Matrix4x4`.|
+|*`Sub4 &w`*| reference to `pos[3]`. can be used as `myVector4.w.x`. can be assigned an `IVector4` (Vector4 or Quaternion) *or* a float[4] *or* the Sub4 reference from another `Matrix4x4` (like myMatrix.x = myMatrix2.x) *or* a `Vector3` *or* addition and subtraction of other Sub4 references from `Matrix4x4`.|
 |||
+
+it is posible to do `MyMatrix.x.x` to access individual elements of the matrix or `MyMatrix.x` to assign the values to a `Vector4`.
 
 ## public methods
 |||
