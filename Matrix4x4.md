@@ -57,7 +57,7 @@ a `Matrix4x4` containing an identity matrix.
 |||
 |:---|:---|
 |*`Matrix4x4(Vector4 x, Vector4 y, Vector4 z, Vector4 w)`*| generates a `Matrix4x4` containing the Vector4s `x`, `y`, `z` and `w`.|
-|*`Matrix4x4`*| generates a `Matrix4x4` containing an identity matrix, wihtout parameters|
+|*`Matrix4x4`*| generates a `Matrix4x4` containing an identity matrix, without parameters|
 |*`Matrix4x4(float (&obj)[4][4])`*| initializes `Matrix4x4` from an matrix of `float` of size `[4][4]`|
 |*`Matrix4x4(float (&x)[4], float (&y)[4], float (&z)[4], float (&w)[4])`*| initializes `Matrix4x4` from 4 arrays of `float` of size 4|
 |*`Matrix4x4(Quaternion quaternion)`*| initializes `Matrix4x4` from a quaternion, resulting in a rotation matrix|
@@ -65,11 +65,11 @@ a `Matrix4x4` containing an identity matrix.
 
 `operator+` adds two `Matrix4x4`s
 
-`operator-` substracts two `Matrix4x4`s
+`operator-` subtracts two `Matrix4x4`s
 
 `operator+=` adds the values of `Matrix4x4` to current
 
-`operator-=` substracts the values of `Matrix4x4` from current
+`operator-=` subtracts the values of `Matrix4x4` from current
 
 
 `operator*` multiplies a `Matrix4x4` by another `Matrix4x4`, performing matrix multiplication.
@@ -83,5 +83,3 @@ a `Matrix4x4` containing an identity matrix.
 `operator==` returns `true` if two Matrix4x4s are equal and `false` if they are different
 
 `operator=` assigns a `Matrix4x4` *or* matrix of `float` of size `[4][4]` to the current `Matrix4x4`
-
-`operator[i]` returns the value at position `i`. *read only*
