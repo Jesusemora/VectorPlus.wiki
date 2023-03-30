@@ -81,3 +81,5 @@ use these to quickly obtain a "vector" in a given direction, or a `Vector3` fill
 `operator/=` divides every value of current `Vector3` by `float`
 
 `operator==` returns `true` if two Vector3s are equal and `false` if they are different
+
+`operator=` assigns the values of `Vector3` *or* the `x` and `y` values of `Vector2` to `Vector3`
