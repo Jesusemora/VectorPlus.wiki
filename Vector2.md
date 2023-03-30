@@ -44,6 +44,7 @@ use these to quickly obtain a "vector" in a given direction, or a `Vector2` fill
 |||
 |:---|:---|
 |*`Vector2(float x, float y)`*| generates a `Vector2` containing the values `x` and `y`.|
+|*`Vector2()`*| generates a `Vector2` containing the values `0` and `0`.|
 
 ## operators
 
