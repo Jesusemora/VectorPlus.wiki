@@ -4,6 +4,8 @@
 
 [[Vector2Int]]
 
+[[Nav_Node2D]]
+
 [[Vector3]]
 
 [[Vector4]]
