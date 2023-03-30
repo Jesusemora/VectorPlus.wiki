@@ -56,6 +56,7 @@ use these to quickly obtain a "vector" in a given direction, or a `Vector3` fill
 |:---|:---|
 |`Vector3(float x, float y, float z)`| generates a `Vector3` containing the values `x`, `y` and `z`.
 |`Vector3`| generates a `Vector3` filled with 0 wihout parameters
+|`Vector3(const Vector3 &vec)`| generates a `Vector3` from another `Vector3`.
 
 #### operators
 
