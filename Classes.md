@@ -8,6 +8,8 @@
 
 [[Vector3]]
 
+[[IVector4]]
+
 [[Vector4]]
 
 [[Quaternion]]
