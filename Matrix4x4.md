@@ -15,8 +15,7 @@ it is posible to do `MyMatrix.x.x` to access individual elements of the matrix o
 ## public methods
 |||
 |:---|:---|
-|*`void mulMatrix(Matrix4x4 obj)`*| multiplies the current `Matrix4x4` by the `Matrix4x4` obj, performing matrix multiplication. this function adds the values to the current `Matrix4x4`.|
-|*`void toArray(float (&obj)[4][4])`*| fills a float matrix of size `[4][4]` `obj` with the values of the current `Matrix4x4`|
+|*`float *toArray()`*| returns a float matrix of size `[4][4]` with the values of the current `Matrix4x4`|
 |*`void Rotate(float phi, float theta, float psi)`*| rotates current `Matrix4x4` using euler axes, in ranges between -1 and 1|
 |*`void Rotate(Vector3 euler)`*| rotates current `Matrix4x4` using euler axes, in ranges between -1 and 1|
 |*`void Translate(Vector3 translation)`*| translates the current `Matrix4x4` in the directions given by `Vector3`|
@@ -79,6 +78,7 @@ a `Matrix4x4` containing an identity matrix.
 
 `operator*` multiplies a `Matrix4x4` by a `Vector4`, performing matrix multiplication and returning a `Vector4`
 
+`operator*=` multiplies the current `Matrix4x4` by another `Matrix4x4`, performing matrix multiplication. this function adds the values to the current `Matrix4x4`.
 
 `operator==` returns `true` if two Matrix4x4s are equal and `false` if they are different
 
