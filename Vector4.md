@@ -12,7 +12,7 @@
 ## public methods
 |Function|Description|
 |:---|:---|
-|*`void toArray(float (&obj)[4])`*| fills a float array of size 4 `obj` with the values of the current `Vector4`|
+|*`float *toArray()`*| returns a float array of size 4 with the values of the current `Vector4`|
 |*`float Magnitude()`*| returns non sqr magnitude of current `Vector4`|
 |*`float sqrMagnitude()`*| returns sqr magnitude of current `Vector4`|
 |*`void Normalize()`*| normalizes current `Vector4`|
